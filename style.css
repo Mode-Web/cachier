@@ -1,0 +1,152 @@
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background-color: #e0ebf3;
+      display: flex;
+      height: 100vh;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      background-color: #2f4d6a;
+      color: #fff;
+      width: 220px;
+      padding: 30px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .sidebar a {
+      text-decoration: none;
+      color: #fff;
+      padding: 12px 20px;
+      width: 100%;
+      text-align: left;
+      transition:  0.3s;
+      font-size: 15px;
+      font-weight: 500;
+    }
+
+    .sidebar a:hover,
+    .sidebar a.active {
+      background-color: #1f3650;
+    }
+
+    /* Main content */
+    .main {
+      background-color: #fff;
+      flex: 1;
+      padding: 40px;
+      border-radius: 10px 0 0 10px;
+      overflow-y: auto;
+    }
+
+    .main h1 {
+      font-size: 22px;
+      margin-bottom: 20px;
+      color: #222;
+    }
+
+    .content-top {
+      display: flex;
+      align-items: center;
+      background-color: #f4f8fc;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 25px;
+    }
+
+    .content-top img {
+   
+      height: auto;
+      margin-right: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      background-color: #2f4d6a;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .card {
+      background-color: #f9fafc;
+      border-radius: 8px;
+      padding: 15px;
+      width: 280px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    p {
+      color: #555;
+      margin: 15px 0;
+      line-height: 1.6;
+    }
+        @media (max-width: 1024px) {
+   
+
+      .sidebar {
+        flex-direction: row;
+        width: 100%;
+        overflow-x: auto;
+        justify-content: center;
+      }
+
+      .sidebar a {
+        padding: 10px 15px;
+        text-align: center;
+        font-size: 14px;
+      }
+
+      .main {
+        border-radius: 0;
+        padding: 20px;
+      }
+
+      .content-top {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .content-top img {
+        width: 120px;
+      }
+
+      .buttons {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .card {
+        width: 100%;
+        max-width: 400px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .main h1 {
+        font-size: 18px;
+      }
+
+      .btn {
+        width: 100%;
+        text-align: center;
+      }
+    }
